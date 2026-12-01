@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "自主工业软件集成招投标商机搜索"
+display_name_en: "Independent Industrial Software Integration Tender Search"
+short_description: "搜索自主工业软件集成招中标，区分集成任务及自主性核验状态"
+description: "依据公告搜索自主工业软件集成招中标，区分产品采购与集成任务，并核验自主性表述与证据。"
+default_prompt: "使用 $independent-industrial-software-integration-tender 搜索自主工业软件集成招投标商机搜索，默认合并招标和中标首页并保留原文依据。"
+examples_zh:
+  - "查近30天全国“自主工业软件集成”的招标和中标公告，先给我第一页。"
+  - "查广东近30天同时涉及自主工业软件和集成的公告，标明实际命中依据。"
+  - "核验我提供的自主工业软件集成公告，区分软件任务、采购范围和交付要求。"
+examples_en:
+  - "Find nationwide tender and award notices for independent industrial software integration from the last 30 days; show only the first page."
+  - "Find Guangdong notices from the last 30 days that mention independent industrial software and integration together; state the actual evidence."
+  - "Review my independent industrial software integration notice and distinguish software scope, procurement scope, and deliverables."
+interface:
+  display_name: "自主工业软件集成招投标商机搜索"
+  short_description: "搜索自主工业软件集成招中标，区分集成任务及自主性核验状态"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $independent-industrial-software-integration-tender 搜索自主工业软件集成招投标商机搜索，默认合并招标和中标首页并保留原文依据。"
